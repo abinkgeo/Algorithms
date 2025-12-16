@@ -1,16 +1,16 @@
 package searching;
 
 
+import static java.util.Arrays.binarySearch;
 import static searching.LinearSearch.linearSearch;
 
 public class Main {
     public static void main(String[] args) {
 
-        String arr1[]={"Java","Python","C"};
-        Integer[] arr2 ={4,5,1,3,2,7,6};
-
-        System.out.println(linearSearch(arr1,"C"));
-        System.out.println(linearSearch(arr2,7));
+    Integer arr[]={1,2,3,4,5,6,7,8,9};
+    String str[]={"F","G","H","I","J","K","L","M"};
+     System.out.println(binarySearch(arr,8));
+     System.out.println(binarySearch(str,"J"));
 
 
 
